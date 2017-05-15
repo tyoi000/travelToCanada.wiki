@@ -1,7 +1,7 @@
-使用Spring boot搭建我们的Web 程序
-Software management tool: Maven
-JDK :1.8
-tomcat : 7.0  （servlet 3.0）
-Spring boot ： spring-boot-starter-parent ： 2.0.0.BUILD-SNAPSHOT
----------------------------------------------------------------
-to do ； mysql(/other DB) ...
+使用Spring boot搭建我们的Web 程序 <br/>
+Software management tool: Maven<br/>
+JDK :1.8<br/>
+tomcat : 7.0  （servlet 3.0）<br/>
+Spring boot ： spring-boot-starter-parent ： 2.0.0.BUILD-SNAPSHOT<br/>
+---------------------------------------------------------------<br/>
+to do ； mysql(/other DB) ...<br/>
