@@ -4,6 +4,9 @@ JDK :1.8<br/>
 tomcat : 7.0  （servlet 3.0）<br/>
 Spring boot ： spring-boot-starter-parent ： 2.0.0.BUILD-SNAPSHOT<br/>
 ---------------------------------------------------------------<br/>
+1. Use Freemarker to create static page instead of dynamic web page  --- still need to learn<br/>
+2. Use CkFinder and CKeditor to do single page editation   --- need to learn more<br/>
+---------------------------------------------------------------<br/>
 to do ； mysql(/other DB) ...<br/>
 
 ----------------------------------------------------------------<br/>
